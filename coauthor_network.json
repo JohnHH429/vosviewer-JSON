@@ -1,0 +1,583 @@
+﻿{
+	"network": {
+		"items": [
+			{
+				"id": 5,
+				"label": "al-naamani, nadine",
+				"x": 0.7362,
+				"y": -0.0599,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 49.0000,
+					"Documents": 8.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.8750
+				}
+			},
+			{
+				"id": 16,
+				"label": "appleby, dina h",
+				"x": 0.8955,
+				"y": -0.3247,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 41.0000,
+					"Documents": 6.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.8333
+				}
+			},
+			{
+				"id": 25,
+				"label": "barg, frances k",
+				"x": -0.2346,
+				"y": 0.6247,
+				"cluster": 3,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 15.0000,
+					"Documents": 9.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.5556
+				}
+			},
+			{
+				"id": 34,
+				"label": "bellazzi, riccardo",
+				"x": -0.5283,
+				"y": -0.0010,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 8.0000,
+					"Documents": 6.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2018.0000
+				}
+			},
+			{
+				"id": 49,
+				"label": "boland, mary regina",
+				"x": -0.1500,
+				"y": -0.4406,
+				"cluster": 2,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 11.0000,
+					"Documents": 5.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2020.0000
+				}
+			},
+			{
+				"id": 50,
+				"label": "bonafide, christopher p",
+				"x": -0.4457,
+				"y": 0.7835,
+				"cluster": 3,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 17.0000,
+					"Documents": 7.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2014.7143
+				}
+			},
+			{
+				"id": 54,
+				"label": "bowles, kathryn h",
+				"x": -0.8078,
+				"y": -0.4144,
+				"cluster": 4,
+				"weights": {
+					"Links": 4.0000,
+					"Total link strength": 19.0000,
+					"Documents": 7.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.2857
+				}
+			},
+			{
+				"id": 181,
+				"label": "holmes, john h",
+				"x": -0.2264,
+				"y": 0.0858,
+				"cluster": 2,
+				"weights": {
+					"Links": 18.0000,
+					"Total link strength": 117.0000,
+					"Documents": 104.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2015.5288
+				}
+			},
+			{
+				"id": 203,
+				"label": "kawut, steven m",
+				"x": 0.6019,
+				"y": 0.2271,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 50.0000,
+					"Documents": 9.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2021.7778
+				}
+			},
+			{
+				"id": 211,
+				"label": "keren, ron",
+				"x": -0.2627,
+				"y": 0.8763,
+				"cluster": 3,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 17.0000,
+					"Documents": 7.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2014.7143
+				}
+			},
+			{
+				"id": 291,
+				"label": "mcclelland, robyn l",
+				"x": 0.4849,
+				"y": -0.0105,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 41.0000,
+					"Documents": 6.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.8333
+				}
+			},
+			{
+				"id": 305,
+				"label": "minhas, jasleen",
+				"x": 0.6426,
+				"y": -0.3315,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 40.0000,
+					"Documents": 6.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.1667
+				}
+			},
+			{
+				"id": 312,
+				"label": "moore, jason h",
+				"x": -0.3236,
+				"y": -0.3266,
+				"cluster": 2,
+				"weights": {
+					"Links": 5.0000,
+					"Total link strength": 16.0000,
+					"Documents": 8.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2019.8750
+				}
+			},
+			{
+				"id": 318,
+				"label": "moutchia, jude",
+				"x": 0.8876,
+				"y": 0.1931,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 33.0000,
+					"Documents": 5.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.4000
+				}
+			},
+			{
+				"id": 332,
+				"label": "naylor, mary d",
+				"x": -0.9984,
+				"y": -0.2692,
+				"cluster": 4,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 18.0000,
+					"Documents": 7.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2012.7143
+				}
+			},
+			{
+				"id": 344,
+				"label": "omenn, gilbert s",
+				"x": -0.6106,
+				"y": 0.2089,
+				"cluster": 2,
+				"weights": {
+					"Links": 2.0000,
+					"Total link strength": 6.0000,
+					"Documents": 5.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2022.8000
+				}
+			},
+			{
+				"id": 349,
+				"label": "palevsky, harold i",
+				"x": 1.0142,
+				"y": -0.0662,
+				"cluster": 1,
+				"weights": {
+					"Links": 8.0000,
+					"Total link strength": 33.0000,
+					"Documents": 5.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2023.0000
+				}
+			},
+			{
+				"id": 374,
+				"label": "ratcliffe, sarah j",
+				"x": -1.0250,
+				"y": -0.4899,
+				"cluster": 4,
+				"weights": {
+					"Links": 3.0000,
+					"Total link strength": 15.0000,
+					"Documents": 5.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2013.2000
+				}
+			},
+			{
+				"id": 471,
+				"label": "urbanowicz, ryan j",
+				"x": 0.3504,
+				"y": -0.2650,
+				"cluster": 1,
+				"weights": {
+					"Links": 10.0000,
+					"Total link strength": 34.0000,
+					"Documents": 6.0000
+				},
+				"scores": {
+					"Avg. pub. year": 2021.8333
+				}
+			}
+		],
+		"links": [
+			{
+				"source_id": 5,
+				"target_id": 16,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 181,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 203,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 291,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 305,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 318,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 349,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 5,
+				"target_id": 471,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 181,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 203,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 291,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 305,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 318,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 349,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 16,
+				"target_id": 471,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 50,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 181,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 25,
+				"target_id": 211,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 181,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 312,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 34,
+				"target_id": 344,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 181,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 312,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 49,
+				"target_id": 471,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 181,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 50,
+				"target_id": 211,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 181,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 312,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 332,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 54,
+				"target_id": 374,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 203,
+				"strength": 9.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 211,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 291,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 305,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 312,
+				"strength": 8.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 318,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 332,
+				"strength": 7.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 344,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 349,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 374,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 181,
+				"target_id": 471,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 203,
+				"target_id": 291,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 203,
+				"target_id": 305,
+				"strength": 6.0000
+			},
+			{
+				"source_id": 203,
+				"target_id": 318,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 203,
+				"target_id": 349,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 203,
+				"target_id": 471,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 291,
+				"target_id": 305,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 291,
+				"target_id": 318,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 291,
+				"target_id": 349,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 291,
+				"target_id": 471,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 305,
+				"target_id": 318,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 305,
+				"target_id": 349,
+				"strength": 4.0000
+			},
+			{
+				"source_id": 305,
+				"target_id": 471,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 312,
+				"target_id": 471,
+				"strength": 1.0000
+			},
+			{
+				"source_id": 318,
+				"target_id": 349,
+				"strength": 3.0000
+			},
+			{
+				"source_id": 318,
+				"target_id": 471,
+				"strength": 2.0000
+			},
+			{
+				"source_id": 332,
+				"target_id": 374,
+				"strength": 5.0000
+			},
+			{
+				"source_id": 349,
+				"target_id": 471,
+				"strength": 3.0000
+			}
+		]
+	}
+}
